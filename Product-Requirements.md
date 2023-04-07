@@ -10,4 +10,4 @@
 * **Registration** – a new user can create a new account and have access to the system. The user will enter in personal details such as a valid email and password.
 * **Login** – an existing user (one who has already registered) can access the app by logging in with their email and password. These details will be checked with those stored on the database and if all is correct then the user will have access to the system.
 * **Forgot password** – if a user has already registered but forgotten their password, they will be able to reset it.
-* **Hub/menu page** – if a user has successfully registered or logged in they will have access to the main menu page where they will have options to create or attempt a quiz.
+* **Hub/menu page** – if a user has successfully registered or logged in they will have access to the main menu page.
