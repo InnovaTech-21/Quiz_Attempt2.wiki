@@ -83,3 +83,34 @@ Monday 3 April
 
 Tuesday 4 April
 * Kimentha and Nusaiba went through all the documentation.
+
+Wednesday 5 April
+* Group checked everything was ready to present to client and marker.
+
+# Sprint 2
+
+Thursday 6 April
+* Group presented to client and got tasks for Sprint 2
+
+Friday 7 April
+* Group presented to marker.
+* Minutes for meeting 1.
+
+Saturday 8 April:
+* Nusaiba and Kimentha worked on the mock UI for the create quiz pages.
+
+Sunday 9 April:
+* Nusaiba and Kimentha presented group with mock UI pages.
+
+Monday 10 April:
+* Meeting 2 Minutes
+
+Tuesday 11 April:
+* Kimentha worked on the UI for the landing page.
+* Amit worked on the code for linking the database.
+
+Wednesday 12 April:
+* Amit linked the create quizzes page.
+
+Thursday 13 April:
+* Amit coded the getUser.
