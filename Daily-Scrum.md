@@ -114,3 +114,43 @@ Wednesday 12 April:
 
 Thursday 13 April:
 * Amit coded the getUser.
+
+Friday 14 April:
+* Shakeel worked on create quiz page.
+
+Saturday 15 April:
+* Shakeel added validation to create quiz page.
+
+Sunday 16 April:
+* Kimentha worked on UI
+
+Monday 17 April:
+* Jacqueline worked on creating quiz for image questions, ran into errors.
+
+Tuesday 18 April:
+* Nusaiba worked on UML diagrams.
+* Shreya worked on multiple choice question page.
+
+Wednesday 19 April:
+* Group meeting
+* Nusaiba worked on UML diagrams.
+* Amit connected the Short-Answer Questions to the database.
+ 
+Thursday 20 April:
+* Shakeel dd the page for answering short questions.
+* Shreya fixed bug on multiple choice question page.
+
+Friday 21 April:
+* Kimentha worked on quiz review page.
+
+Saturday 22 April:
+* Kimentha worked on quiz review page.
+
+Sunday 23 April:
+* Group meeting.
+* Shakeel worked on creating unit tests.
+
+Monday 24 April:
+* Shakeel worked on creating unit tests.
+
+Tuesday 25 April:
