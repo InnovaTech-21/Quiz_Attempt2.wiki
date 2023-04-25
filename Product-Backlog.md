@@ -17,7 +17,7 @@
 - [x] As a user, I want to attempt completing (answering) a quiz so that I can get a score and get onto the leader board.
 * Given that I have successfully logged in and I am on the menu page when I click on a quiz then I will complete it and get a score.
 
-- [x] As a user, I want to create new questions (multiple choice, essay, True or False, image based) and answers so that I can create new quizzes.
+- [x] As a user, I want to create new questions (multiple choice, answer, image based) and answers so that I can create new quizzes.
 * Given that I am a user on the menu page when I click create quiz and enter the question and answer then it will be stored on the system.
 
 - [x] As a user, I want to tag the quizzes I create so that they can be found in their categories.
