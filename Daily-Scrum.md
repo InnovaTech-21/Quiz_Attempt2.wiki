@@ -137,14 +137,16 @@ Wednesday 19 April:
 * Amit connected the Short-Answer Questions to the database.
  
 Thursday 20 April:
-* Shakeel dd the page for answering short questions.
+* Shakeel did the page for answering short questions.
 * Shreya fixed bug on multiple choice question page.
 
 Friday 21 April:
-* Kimentha worked on quiz review page.
+* Group meeting.
+* Nusaiba worked on the UML diagrams. 
 
 Saturday 22 April:
-* Kimentha worked on quiz review page.
+* Jacqueline worked on the image based question page.
+* Nusiaba worked on the UML diagrams.
 
 Sunday 23 April:
 * Group meeting.
@@ -152,5 +154,10 @@ Sunday 23 April:
 
 Monday 24 April:
 * Shakeel worked on creating unit tests.
+* Nusaiba worked on putting all the documentation together.
 
 Tuesday 25 April:
+* Shreya worked on fixing the errors with the multiple choice question page.
+
+Wednesday 26 April:
+* Shreya worked on fixing the errors with the multiple choice question page.
