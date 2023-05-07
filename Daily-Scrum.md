@@ -161,3 +161,14 @@ Tuesday 25 April:
 
 Wednesday 26 April:
 * Shreya worked on fixing the errors with the multiple choice question page.
+
+# Sprint 3
+Thursday 27 April
+* Group presented to client and got tasks for Sprint 3.
+
+Friday 28 April
+* Group met with the marker.
+
+Saturday 29 April
+Sunday 30 April
+Monday 1 May
