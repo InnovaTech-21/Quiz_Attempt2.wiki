@@ -146,7 +146,7 @@ Friday 21 April:
 
 Saturday 22 April:
 * Jacqueline worked on the image based question page.
-* Nusiaba worked on the UML diagrams.
+* Nusaiba worked on the UML diagrams.
 
 Sunday 23 April:
 * Group meeting.
@@ -163,12 +163,72 @@ Wednesday 26 April:
 * Shreya worked on fixing the errors with the multiple choice question page.
 
 # Sprint 3
-Thursday 27 April
+Thursday 27 April:
 * Group presented to client and got tasks for Sprint 3.
 
-Friday 28 April
+Friday 28 April:
 * Group met with the marker.
 
-Saturday 29 April
-Sunday 30 April
-Monday 1 May
+Saturday 29 April:
+* Backlog Refinement meeting.
+
+Sunday 30 April:
+* Jacqueline and Amit worked on uploading images to the database.
+
+Monday 1 May:
+* Jacqueline and Amit worked on uploading images to the database.
+
+Tuesday 2 May:
+* Jacqueline and Amit worked on uploading images to the database.
+* Shakeel worked on adding a timer for the quizzes.
+
+Wednesday 3 May:
+* Shakeel worked on adding a timer for the quizzes.
+* Shreya worked on the table-like quiz.
+
+Thursday 4 May:
+* Shreya worked on the table-like quiz.
+
+Friday 5 May:
+* Group meeting - meeting 1.
+
+Saturday 6 May:
+* Kimentha worked on the new UI for the landing page.
+* Shreya worked on the table-like quiz.
+
+Sunday 7 May:
+* Kimentha worked on the new UI for the landing page.
+* Shreya worked on the table-like quiz.
+
+Monday 8 May:
+* Nusaiba worked on the quiz stats page.
+* Kimentha worked on the new UI for the landing page.
+
+Tuesday 9 May:
+* Nusaiba worked on the quiz stats page.
+* Kimentha worked on the new UI for the landing page.
+
+Wednesday 10 May: 
+* Group meeting - meeting 2.
+
+Thursday 11 May:
+* Amit did the database linking for the quiz stats.
+* Jacqueline worked on the pre-requisites for quizzes.
+
+Friday 12 May:
+* Amit worked on setting up a mock database for unit testing.
+* Jacqueline worked on the pre-requisites for quizzes.
+
+Saturday 13 May:
+* Amit worked on setting up a mock database for unit testing.
+* Jacqueline worked on the pre-requisites for quizzes.
+
+Sunday 14 May:
+* Jacqueline worked on the pre-requisites for quizzes.
+* Shakeel worked on unit tests.
+
+Monday 15 May:
+Tuesday 16 May:
+Wednesday 17 May:
+Thursday 18 May:
+Friday 19 May:
