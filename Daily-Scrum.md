@@ -228,7 +228,16 @@ Sunday 14 May:
 * Shakeel worked on unit tests.
 
 Monday 15 May:
+* Group meeting - meeting 3.
+
 Tuesday 16 May:
+* Shakeel finished the pre-requisites for the quizzes.
+* Nusaiba worked on the diagrams.
+* Amit finished up the quiz stats page.
+
 Wednesday 17 May:
+* Shreya finished the table like quiz.
+* Kimentha finished up the new UI.
+
 Thursday 18 May:
 Friday 19 May:
