@@ -240,4 +240,8 @@ Wednesday 17 May:
 * Kimentha finished up the new UI.
 
 Thursday 18 May:
+* Group did a test of the system and made sure everything worked as needed.
+
 Friday 19 May:
+* Group met with the marker.
+* Group presented to client and got tasks for Sprint 4.
