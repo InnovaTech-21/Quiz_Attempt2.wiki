@@ -57,7 +57,7 @@
 - [x] As a user creating quizzes, I want the ability to set pre-requisite quizzes so that my quiz can only be taken by other users who have completed the specified pre-requisite quizzes, otherwise it will be locked.
 * Given that I am a user, when I am creating a quiz, then I should have the option to specify pre-requisite quizzes that need to be completed before attempting my quiz.
 
-- [x] As a user creating a quiz, I want to review my quiz so that wit is correct and other users can attempt it.
+- [x] As a user creating a quiz, I want to review my quiz so that it is correct and other users can attempt it.
 * Given that I am a user creating a quiz, when I am finished entering the questions and answers then I should be able to review my quiz.
 
 
