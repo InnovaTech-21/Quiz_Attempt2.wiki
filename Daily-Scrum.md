@@ -242,9 +242,31 @@ Wednesday 17 May:
 Thursday 18 May:
 * Group did a test of the system and made sure everything worked as needed.
 
-# Sprint 4
-
 Friday 19 May:
 * Group met with the marker.
+
+# Sprint 4
+
+Saturday 20 May:
+* Shakeel fixed quiz stats page.
+
+Sunday 21 May:
+* Shakeel fixed quiz stats page.
+
+Monday 22 May:
+* Amit fixed showing of number of completed quizzes user has done.
+
+Tuesday 23 May:
 * Group presented to client and got tasks for Sprint 4.
 * Group has sprint planning meeting.
+
+Wednesday 24 May:
+Thursday 25 May:
+Friday 26 May:
+Saturday 27 May:
+Sunday 28 May:
+Monday 29 May:
+Tuesday 30 May:
+Wednesday 31 May:
+Thursday 1 June
+Friday 2 June:
