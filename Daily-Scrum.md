@@ -242,6 +242,9 @@ Wednesday 17 May:
 Thursday 18 May:
 * Group did a test of the system and made sure everything worked as needed.
 
+# Sprint 4
+
 Friday 19 May:
 * Group met with the marker.
 * Group presented to client and got tasks for Sprint 4.
+* Group has sprint planning meeting.
