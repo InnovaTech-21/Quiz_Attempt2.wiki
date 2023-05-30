@@ -3,6 +3,8 @@
 * Users will be able to attempt (answer) quizzes, quizzes will be tagged category.
 * Users will be allowed to create their own quizzes, which will also be tagged by category.
 * Question types for quizzes can be image-based questions, matching questions, simple question-answer, essay questions.
+* ChatGPT can create questions and answers based on a category.
+* Users can view their ranking, view quiz statistics and even attempt a random quiz.
 * Once a user has completed a quiz, they should be able to view their score for the quiz and rate it.
 
 **The following is a list of initial high-level requirements specified by the client for the product by the end of the _first sprint_:**
