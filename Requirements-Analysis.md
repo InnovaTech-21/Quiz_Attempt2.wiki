@@ -11,9 +11,8 @@ All users will have the ability to:
 * Access to a hub/menu page
 * Attempt quizzes
 * Create quizzes (with categories)
-* Share results of quizzes with friends 
 * Rate quizzes
-* Create groups for competitions 
+* Attempt a random quiz
 * Logout 
 
 ### System Requirements
