@@ -19,3 +19,16 @@
 * **Tag Quiz** – when a user creates a new quiz, they will be allowed to tag it according to its category (such as Anime, General Knowledge, Science etc.). 
 * **Search for quiz** – a user will be able to search for quizzes by their specific category (such as the ones mentioned in the point above).
 * **Attempt Quiz** – users will be allowed to attempt quizzes.   
+
+**The following is a list of initial high-level requirements specified by the client for the product by the end of the _third sprint_:**
+* **Choose quiz on landing page**  – a user will be able to view quizzes on the landing page and once they are logged in they can attempt them. 
+* **Images with quiz titles** - quizzes on the landing page must have images above question title.
+* **Completed Quizzes** - the number of quizzes a user has completed should be displayed on the user’s home page.
+* **Quiz Score** - after a user has completed a quiz, they should know how well they did on that quiz (show a mark).
+* **Timed Quiz** – a user who creates a quiz should have the option to put a timer. Once the timer runs out, the quiz submits and a mark is displayed. 
+* **Pre-requisite quizzes** - a user should have the option to implement that their quiz can only be taken by other users if they have completed certain pre-requisite quizzes. If they have not completed it, then the quiz will be locked.
+* **Publish/Review Page** – a user who creates a quiz should be able to review their quiz before they create it.
+
+
+**The following is a list of initial high-level requirements specified by the client for the product by the end of the _fourth sprint_:**
+* **Quiz Stats** – a summary statistics for the quizzes a user made that other users have done. 
