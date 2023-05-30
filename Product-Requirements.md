@@ -3,8 +3,7 @@
 * Users will be able to attempt (answer) quizzes, quizzes will be tagged category.
 * Users will be allowed to create their own quizzes, which will also be tagged by category.
 * Question types for quizzes can be image-based questions, matching questions, simple question-answer, essay questions.
-* Once a user has completed a quiz, they will be allowed to share results of their quizzes.
-* Users can create groups with their friends, this can be used for competitions.
+* Once a user has completed a quiz, they should be able to view their score for the quiz and rate it.
 
 **The following is a list of initial high-level requirements specified by the client for the product by the end of the _first sprint_:**
 * **Registration** – a new user can create a new account and have access to the system. The user will enter in personal details such as a valid email and password.
