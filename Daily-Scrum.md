@@ -261,12 +261,36 @@ Tuesday 23 May:
 * Group has sprint planning meeting.
 
 Wednesday 24 May:
+* Amit worked on linking ChatGPT to let it create quizzes.
+* Nusaiba worked on the external documentation.
+
 Thursday 25 May:
+* Amit worked on linking ChatGPT to let it create quizzes.
+* Nusaiba worked on the external documentation.
+
 Friday 26 May:
+* Amit worked on linking ChatGPT to let it create quizzes.
+* Jacquiline worked on adding a "Random" option to attempt quizzes.
+
 Saturday 27 May:
+* Amit worked on the ranking page.
+* Jacquiline worked on adding a "Random" option to attempt quizzes.
+
 Sunday 28 May:
+* Jacquiline worked on adding a "Random" option to attempt quizzes.
+* Shreya worked on the rating for quizzes. 
+* Shakeel worked on unit tests and translating a quiz into another language.
+
 Monday 29 May:
+* Shreya worked on the rating for quizzes. 
+* Kimentha worked on the UI.
+* Shakeel worked on unit tests and translating a quiz into another language.
+
 Tuesday 30 May:
+* Kimentha worked on the UI.
+* Shakeel worked on unit tests and translating a quiz into another language.
+
 Wednesday 31 May:
+
 Thursday 1 June
 Friday 2 June:
