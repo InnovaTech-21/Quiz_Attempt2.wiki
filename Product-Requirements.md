@@ -33,3 +33,8 @@
 
 **The following is a list of initial high-level requirements specified by the client for the product by the end of the _fourth sprint_:**
 * **Quiz Stats** – a summary statistics for the quizzes a user made that other users have done. 
+* **Randomising quizzes** – a user can attempt a random quiz from those that have been created.
+* **Autogenerate quizzes** - use ChatGPT to allow users to autogenerate questions and answers.
+* **Ranking** - users should be ranked according to various statistics (such as highest score, average score etc.)
+* **Rating** - after a user completed a quiz they should be able to rate it (5 star rating).
+* **Quiz in another language** – allows a user to create a quiz in English and then it will get translated it into another language from a given list.
