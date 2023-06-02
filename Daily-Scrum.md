@@ -291,6 +291,7 @@ Tuesday 30 May:
 * Shakeel worked on unit tests and translating a quiz into another language.
 
 Wednesday 31 May:
+Unit tests.
 
-Thursday 1 June
-Friday 2 June:
+Thursday 1 June:
+Final meeting with client, to show final product.
